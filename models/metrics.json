@@ -1,0 +1,17 @@
+{
+  "test_accuracy": 0.7895,
+  "n_train": 177,
+  "n_val": 38,
+  "n_test": 38,
+  "confusion_matrix": [
+    [
+      9,
+      6
+    ],
+    [
+      2,
+      21
+    ]
+  ],
+  "seed": 42
+}
